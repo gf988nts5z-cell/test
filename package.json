@@ -1,0 +1,22 @@
+{
+  "name": "cloud-drive-file-manager",
+  "version": "1.0.0",
+  "description": "Modern PHP file manager with GD thumbnail support",
+  "main": "index.php",
+  "scripts": {
+    "build": "zip -r cloud_drive.zip . -x '*.git*' 'node_modules/*' '*.zip'",
+    "dev": "php -S localhost:8000",
+    "test": "php -l *.php && php -l core/*.php && php -l modules/*.php && php -l views/*.php"
+  },
+  "keywords": [
+    "php",
+    "file-manager",
+    "gd",
+    "thumbnails",
+    "cloud-drive"
+  ],
+  "author": "Cloud Drive Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
